@@ -13,7 +13,7 @@
             ink: {
               heading: '#0D1B2A',
               body: '#334155',
-              muted: '#64748B',
+              muted: '#475569',
               subtle: '#94A3B8',
             }
           },
